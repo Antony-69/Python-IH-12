@@ -29,7 +29,7 @@ dot.attr(rankdir='TB', splines='ortho', nodesep='0.5', ranksep='0.5')
 #start & loop
 dot.node('start', 'Start', shape='oval')
 dot.node('init', 'A = [5, 3, 8, 0, 7, 2, 4, 1, 2, 4]', shape='parallelogram')
-dot.node('loop', 'More items?', shape='diamond')
+dot.node('loop', 'More items?', shape='hexagon')
 
 #conditions & actions
 dot.node('cond1', 'n > 4 ?', shape='diamond')
